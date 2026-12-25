@@ -114,4 +114,4 @@ Base URL: `http://localhost:5000/api/expenses`
 | GET | `/api/expenses` | Retrieve all expenses |
 | POST | `/api/expenses` | Add a new expense |
 | PUT | `/api/expenses/:id` | Update an expense |
-| DELETE | `/api/expenses
+| DELETE | `/api/expenses  | Delete an expense |
